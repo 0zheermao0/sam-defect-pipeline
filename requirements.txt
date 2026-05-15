@@ -1,0 +1,5 @@
+ultralytics>=8.3.237
+numpy
+Pillow
+mlx-vlm
+open-clip-torch

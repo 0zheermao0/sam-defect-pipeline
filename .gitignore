@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+env.bak/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Tooling / harness state
+.omc/
+
+# SAM3 model weights (3.3 GB)
+SAM3/
+
+# Pipeline outputs & visualizations
+sam_gemma_full*/
+results/
+crops_for_review/
+
+# Defect knowledge base (generated embeddings & image index)
+defect_kb/
+
+# Test / scratch images
+*.jpg
+*.jpeg
+*.png
+!README.md
